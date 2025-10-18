@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>DOMINA TUS PENSAMIENTOS — Lecciones Estoicas para la Vida Real</title>
+<meta name="description" content="Más de 1000 personas transformaron su mente. Solo 12 copias digitales disponibles. Accede ahora y comienza tu cambio en 20 minutos.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold: #f5c542;
+  --dark-blue: #081021;
+  --panel: rgba(255,255,255,0.03);
+  --muted: #aeb3b8;
+  --maxw: 1100px;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Arial;
+  background:linear-gradient(180deg,#071026 0%, #05121b 60%);
+  color:#eef0f2;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+.container{max-width:var(--maxw);margin:0 auto;padding:28px;}
+.header{
+  display:flex;gap:28px;align-items:center;justify-content:space-between;
+  padding:18px 0;
+}
+.brand{display:flex;gap:14px;align-items:center}
+.logo{
+  width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,#0b1220,#09131c);
+  display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;font-size:1.1rem;
+  box-shadow:0 8px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.02)
+}
+.title{font-family:Merriweather,serif;font-size:1.05rem;color:#fff}
+.nav{display:flex;gap:12px;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px}
+.nav a:hover{color:var(--gold)}
+.hero{
+  display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0 10px;border-radius:12px;
+}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:0.06em}
+.h1{font-family:Merriweather,serif;font-size:2.2rem;margin:8px 0 8px;color:#fff}
+.lead{color:#dfe3e6;font-size:1.05rem;max-width:760px}
+.cta-row{margin-top:18px;display:flex;gap:12px;align-items:center}
+.btn{
+  background:linear-gradient(180deg,var(--gold),#e6b93a);
+  color:#071018;padding:14px 22px;border-radius:12px;font-weight:800;text-decoration:none;
+  box-shadow:0 14px 40px rgba(0,0,0,0.6);transition:all .22s ease;
+  display:inline-flex;align-items:center;gap:10px;
+}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.05);box-shadow:0 18px 50px rgba(0,0,0,0.7)}
+.btn:active{transform:translateY(0)}
+.ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:12px 16px;border-radius:10px;text-decoration:none}
+.panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.price{font-weight:900;color:var(--gold);font-size:1.6rem;margin-top:6px}
+.small{color:var(--muted);font-size:0.95rem}
+.media{display:grid;grid-template-columns:1fr 360px;gap:22px;align-items:start;margin-top:18px}
+.video{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03);box-shadow:0 16px 50px rgba(0,0,0,0.6)}
+iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.features{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{background:linear-gradient(180deg,#0b0f14,#071018);padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+.feature h4{margin:0 0 8px;color:var(--gold)}
+.feature p{margin:0;color:#dcdcdc}
+.image-center{display:flex;justify-content:center;margin:28px 0}
+.book-image{max-width:320px;width:100%;border-radius:12px;border:8px solid rgba(245,197,66,0.08);box-shadow:0 18px 60px rgba(0,0,0,0.6)}
+.testimonials{margin-top:28px}
+.test-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.test-card{background:linear-gradient(180deg,#0d1014,#091015);padding:16px;border-radius:10px;border-left:4px solid var(--gold);color:#fff;font-style:italic}
+.stars{color:var(--gold);margin-bottom:8px}
+.urgency{display:flex;gap:14px;align-items:center;background:linear-gradient(90deg,#06101a,#041018);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);margin-top:18px}
+.countdown{font-weight:900;color:var(--gold);font-size:1.6rem}
+.units{color:#fff;font-weight:700}
+.guarantee{margin-top:26px;padding:20px;background:linear-gradient(180deg,#071019,#041018);border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+.footer{margin-top:40px;padding:26px 0;text-align:center;color:var(--muted);font-size:0.95rem}
+
+/* popup */
+.popup-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;z-index:1200;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.popup{background:rgba(6,6,6,0.95);border-radius:12px;padding:20px 22px;max-width:520px;color:var(--gold);text-align:center;border:1px solid rgba(255,255,255,0.04);box-shadow:0 24px 80px rgba(0,0,0,0.7)}
+.popup p{color:var(--gold);margin:12px 0;font-size:1.05rem}
+.popup.show{opacity:1;pointer-events:auto}
+
+/* sticky CTA */
+.sticky{position:fixed;left:18px;right:18px;bottom:18px;z-index:1100;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,#041019,#06111b);padding:12px 16px;border-radius:12px;border:1px solid rgba(255,255,255,0.04);box-shadow:0 20px 80px rgba(0,0,0,0.7)}
+.sticky .price{margin:0}
+
+/* responsive */
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr}
+  .media{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .test-grid{grid-template-columns:1fr}
+  iframe{min-height:220px}
+  .book-image{max-width:260px}
+  .logo{width:56px;height:56px}
+  .h1{font-size:1.6rem}
+  .container{padding:16px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header" role="banner">
+    <div class="brand">
+      <div class="logo">DT</div>
+      <div>
+        <div class="title">DOMINA TUS PENSAMIENTOS</div>
+        <div class="small">Lecciones Estoicas para la Vida Real</div>
+      </div>
+    </div>
+    <nav class="nav" role="navigation" aria-label="Navegación">
+      <a href="#benefits">Beneficios</a>
+      <a href="#videos">Videos</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#garantia">Garantía</a>
+    </nav>
+  </header>
+
+  <section class="hero" aria-label="Hero">
+    <div>
+      <div class="kicker">Más de 1000 personas transformaron su mente</div>
+      <h1 class="h1">Solo 20 minutos para empezar a calmar tu mente y recuperar el control</h1>
+      <p class="lead">Accede a técnicas prácticas y aplicables hoy mismo. Lectura rápida, resultados reales. Accede ahora por solo <strong>$4.99</strong>.</p>
+
+      <div class="cta-row">
+        <a id="primaryCTA" class="btn" href="https://pay.hotmart.com/A91885143G" target="_blank">Acceder ahora</a>
+        <a class="ghost" href="#benefits">Ver beneficios</a>
+      </div>
+
+      <div class="urgency" style="margin-top:16px;max-width:640px">
+        <div>
+          <div style="color:var(--muted);font-size:0.95rem">Oferta por tiempo limitado</div>
+          <div class="countdown" id="countdown">20:00</div>
+        </div>
+        <div style="margin-left:auto;text-align:right">
+          <div style="color:var(--muted);font-size:0.95rem">Quedan</div>
+          <div class="units" id="units">12</div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="panel" aria-label="Comprar">
+      <div style="display:flex;align-items:center;gap:12px;justify-content:space-between">
+        <div>
+          <div class="small">Oferta especial</div>
+          <div class="price">$4.99</div>
+          <div class="small">Acceso inmediato · Garantía 7 días</div>
+        </div>
+        <div style="width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#071019,#07121a);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800">DT</div>
+      </div>
+
+      <a id="sideCTA" class="btn" href="https://pay.hotmart.com/A91885143G" target="_blank" style="display:block;margin-top:16px;text-align:center">Acceder ahora</a>
+
+      <div style="margin-top:12px;color:var(--muted)">
+        <strong>Incluye:</strong>
+        <ul style="margin:8px 0 0 18px;color:#dcdcdc">
+          <li>PDF con ejercicios y plan de 7 días</li>
+          <li>Checklist descargable</li>
+          <li>Guía rápida de emergencia</li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+
+  <section id="benefits" class="features" aria-label="Beneficios">
+    <div class="feature">
+      <h4>Control en 20 minutos</h4>
+      <p>Prácticas concretas para detener la rumiación y recuperar enfoque sin esfuerzo excesivo.</p>
+    </div>
+    <div class="feature">
+      <h4>Rutina de 7 días</h4>
+      <p>Plan estructurado para convertir las técnicas en hábito y ver resultados sostenibles.</p>
+    </div>
+    <div class="feature">
+      <h4>Acceso inmediato</h4>
+      <p>Compra, descarga y aplica: todo en minutos, sin esperas.</p>
+    </div>
+  </section>
+
+  <section id="videos" class="media" aria-label="Videos">
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/CRrO8k8HQ_I?rel=0" title="Video promocional" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="panel">
+      <h3>Por qué funciona</h3>
+      <p style="color:#dcdcdc">Métodos basados en principios prácticos y comprobables. No es solo teoría: son técnicas que puedes aplicar ahora y medir su efecto.</p>
+      <ul style="color:#ddd;margin-top:12px">
+        <li>Simplificado para acción inmediata</li>
+        <li>Enfoque en resultados en menos de una semana</li>
+        <li>Respaldo práctico y sencillo</li>
+      </ul>
+      <div style="margin-top:16px">
+        <a id="panelCTA" class="btn" href="https://pay.hotmart.com/A91885143G" target="_blank">Acceder ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="image-center" aria-hidden="false">
+    <img src="Diseño sin título (3).png" alt="Ebook Domina tus pensamientos" class="book-image">
+  </div>
+
+  <section id="testimonios" class="testimonials" aria-label="Testimonios">
+    <h2 style="color:var(--gold);text-align:center;margin-bottom:18px">Testimonios que confirman resultados</h2>
+    <div class="test-grid">
+      <div>
+        <div class="test-card"><div class="stars">★★★★★</div>"En 3 días noté menos pensamiento repetitivo y más claridad." — Ana P., Medellín</div>
+        <div class="test-card"><div class="stars">★★★★★</div>"Simple, directo y efectivo. Lo recomiendo a quien sufre ansiedad." — Luis M., Bogotá</div>
+        <div class="test-card"><div class="stars">★★★★★</div>"Recuperé control en situaciones que antes me paralizaban." — Marcos R., Cali</div>
+      </div>
+      <div>
+        <div class="test-card"><div class="stars">★★★★★</div>"Lo leí en una tarde y cambió mi forma de pensar. Me siento más libre." — Carla S., Lima</div>
+        <div class="test-card"><div class="stars">★★★★★</div>"Herramientas claras y aplicables. Resultados visibles." — Pedro H., Ciudad de México</div>
+        <div class="test-card"><div class="stars">★★★★★</div>"Siento que tengo una guía práctica para dominar mis pensamientos." — Natalia V., Buenos Aires</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="garantia" aria-label="Garantía">
+    <div class="guarantee panel">
+      <h3 style="color:var(--gold)">Garantía de satisfacción — 7 días</h3>
+      <p style="color:#dcdcdc">Compra sin riesgo. Hotmart gestiona reembolsos en 7 días si el material no cumple tus expectativas. Mi objetivo es ofrecerte herramientas prácticas que funcionen; si no es así, pide el reembolso.</p>
+      <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+      <p style="font-weight:700;color:#fff">Toma el control hoy. Tu mente es la base de todo lo que harás mañana.</p>
+      <div style="margin-top:12px">
+        <a id="finalCTA" class="btn" href="https://pay.hotmart.com/A91885143G" target="_blank">Acceder ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 Diego Triana · DOMINA TUS PENSAMIENTOS — Todos los derechos reservados.
+  </footer>
+</div>
+
+<!-- Popup (hidden) -->
+<div id="popupBackdrop" class="popup-backdrop" aria-hidden="true">
+  <div class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <h3 id="popupTitle" style="margin:0;color:var(--gold);">Gracias por confiar en tu transformación</h3>
+    <p>En pocos segundos serás redirigido al pago seguro.</p>
+    <div style="margin-top:12px">
+      <button id="popupClose" class="btn" style="background:transparent;color:var(--gold);border:1px solid rgba(255,255,255,0.06)">Ir ahora</button>
+    </div>
+  </div>
+</div>
+
+<!-- Sticky CTA -->
+<div class="sticky" aria-hidden="false">
+  <div>
+    <div style="font-weight:800">Acceso inmediato</div>
+    <div style="color:var(--muted);font-size:0.92rem">Ebook + recursos</div>
+  </div>
+  <div style="display:flex;gap:12px;align-items:center">
+    <div class="price">$4.99</div>
+    <a id="stickyCTA" class="btn" href="https://pay.hotmart.com/A91885143G" target="_blank">Acceder ahora</a>
+  </div>
+</div>
+
+<script>
+// Countdown 20 minutes per visitor
+(function(){
+  const KEY = 'dt_20m_v3';
+  const now = Date.now();
+  let deadline = localStorage.getItem(KEY);
+  if(!deadline || isNaN(parseInt(deadline,10))){
+    deadline = now + 20*60*1000; // 20 minutes
+    localStorage.setItem(KEY, deadline);
+  } else {
+    deadline = parseInt(deadline,10);
+  }
+  function pad(n){return String(n).padStart(2,'0')}
+  function update(){
+    const left = Math.max(0, deadline - Date.now());
+    const mins = Math.floor(left/(1000*60));
+    const secs = Math.floor((left%(1000*60))/1000);
+    document.getElementById('countdown').innerText = pad(mins)+':'+pad(secs);
+    // units simulate 12 -> decrease slowly (every 2 minutes)
+    const started = parseInt(localStorage.getItem(KEY),10);
+    const elapsedMin = Math.floor((Date.now() - (started - 20*60*1000))/(1000*60));
+    const dec = Math.floor(elapsedMin/2);
+    const leftUnits = Math.max(3, 12 - dec);
+    document.getElementById('units').innerText = leftUnits;
+  }
+  update();
+  setInterval(update,500);
+})();
+
+// Popup behavior: show after 2 seconds then redirect to payment
+(function(){
+  const payUrl = "https://pay.hotmart.com/A91885143G";
+  const ctas = document.querySelectorAll('a.btn[target="_blank"]');
+  const popup = document.getElementById('popupBackdrop');
+  const closeBtn = document.getElementById('popupClose');
+
+  function showPopupAndRedirect(){
+    popup.classList.add('show');
+    popup.setAttribute('aria-hidden','false');
+    // after 2 seconds, redirect
+    setTimeout(()=>{ window.location.href = payUrl; }, 2500);
+  }
+
+  ctas.forEach(el=>{
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      // show popup with slight delay to feel credible
+      setTimeout(showPopupAndRedirect, 600); // show after 600ms, then redirect 2.5s after show
+    });
+  });
+
+  closeBtn.addEventListener('click', function(){
+    // immediate redirect if user clicks the popup button
+    window.location.href = payUrl;
+  });
+})();
+
+// Smooth small reveal on scroll (optional subtle)
+(function(){
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.style.transform = 'translateY(0)';
+        entry.target.style.opacity = '1';
+        obs.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.08});
+  document.querySelectorAll('.feature, .panel, .test-card, .video, .book-image, .panel').forEach(el=>{
+    el.style.transform='translateY(10px)';
+    el.style.opacity='0.0';
+    el.style.transition='all .6s ease';
+    obs.observe(el);
+  });
+})();
+
+// Add UTM params to CTAs
+(function(){
+  const ids = ['primaryCTA','sideCTA','panelCTA','finalCTA','stickyCTA','stickyBuy'];
+  ids.forEach(id=>{
+    const el = document.getElementById(id);
+    if(el){
+      try{
+        const url = new URL(el.href);
+        url.searchParams.set('utm_source','landing');
+        url.searchParams.set('utm_medium','meta');
+        url.searchParams.set('utm_campaign','ebook_launch');
+        el.href = url.toString();
+      }catch(e){}
+    }
+  });
+})();
+</script>
+</body>
+</html>
